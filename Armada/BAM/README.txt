@@ -1,4 +1,4 @@
-BAM for DCS World, version 0.3.1
+BAM for DCS World, version 0.3.2
 
 INSTALL
 1. Close DCS.
@@ -8,7 +8,7 @@ INSTALL
 3. Start DCS. The ship is in the Mission Editor under Ship, country Spain,
    as "BAM". Choose P-41 to P-46 in the paint scheme list.
 
-This version has not been run inside DCS yet. If the ship is missing or looks
+The ship loads in DCS; guns and helicopter landing are not tested yet. If it looks
 wrong, the reason is in Saved Games\DCS\Logs\dcs.log (search for "BAM").
 
 FIRST TEST CHECKLIST
@@ -41,3 +41,7 @@ the livery lookup in 0.1.0 and 0.2.0. Speed, range and crew follow the ship file
 CHANGES IN 0.3.1
 Renamed from BAM_Meteoro to BAM (folder, unit name and livery folder). Delete the
 old BAM_Meteoro folder. Missions that used the old unit need the ship placed again.
+
+CHANGES IN 0.3.2
+Hull plating is almost smooth, with much less relief, dirt and shine. The dark
+area behind the hangar vents now follows the real openings.
