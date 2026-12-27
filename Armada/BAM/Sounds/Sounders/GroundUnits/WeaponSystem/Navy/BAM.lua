@@ -1,0 +1,17 @@
+dofile("Tools.lua")
+dofile("GroundUnits/WeaponSystem/Tools/weapons.lua")
+dofile("GroundUnits/WeaponSystem/Tools/CannonSounds.lua")
+dofile("GroundUnits/WeaponSystem/Tools/AutoGunSounds.lua")
+
+BAM_weapons = weapons:new()
+
+BAM_weapons:addTurret(1)
+BAM_weapons:addLauncher(1, 1, ship_MK75)
+BAM_weapons:addTurret(2)
+BAM_weapons:addLauncher(2, 1, automatic_gun_25mm)
+BAM_weapons:addTurret(3)
+BAM_weapons:addLauncher(3, 1, automatic_gun_25mm)
+BAM_weapons:addTurret(4)
+BAM_weapons:addLauncher(4, 1, machinegun_12_7_M2)
+BAM_weapons:addTurret(5)
+BAM_weapons:addLauncher(5, 1, machinegun_12_7_M2)

@@ -1,0 +1,24 @@
+BAM
+
+bam.edm
+
+The Buque de Accion Maritima (BAM) is the Spanish Navy's ocean patrol ship, built by Navantia. Six ships are in this mod: P-41 Meteoro, P-42 Rayo, P-43 Relampago, P-44 Tornado, P-45 Audaz and P-46 Furor.
+
+Specifications
+Length: 93.9 m
+Beam: 14.2 m
+Draught: 4.2 m
+Full load displacement: 2,670 t
+Maximum speed: about 20.5 kn
+Published range: about 8,700 nmi
+Crew: 46
+Flight deck: 24.7 x 13.5 m, one medium helicopter
+Armament: one 76/62 mm gun, two 25 mm Mk 38 Mod 2 mounts, two 12.7 mm machine guns
+
+Ships (launched / delivered)
+P-41 Meteoro: 16 Oct 2009 / 28 Jul 2011
+P-42 Rayo: 18 May 2010 / 26 Oct 2011
+P-43 Relampago: 6 Oct 2010 / 6 Feb 2012
+P-44 Tornado: 21 Mar 2011 / 19 Jul 2012
+P-45 Audaz: 30 Mar 2017 / 27 Jul 2018
+P-46 Furor: 8 Sep 2017 / 21 Jan 2019

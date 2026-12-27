@@ -1,0 +1,8 @@
+model = {
+	lods = {
+		{"bam.edm", 1200.0};
+		{"bam_lod1.edm", 5000.0};
+		{"bam_lod2.edm", 30000.0};
+	};
+	collision_shell = "bam_collision.edm";
+}

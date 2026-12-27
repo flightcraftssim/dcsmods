@@ -1,0 +1,43 @@
+BAM for DCS World, version 0.3.1
+
+INSTALL
+1. Close DCS.
+2. Copy the folder BAM into:
+     %USERPROFILE%\Saved Games\DCS\Mods\tech\
+   (create Mods and tech if they do not exist; some installs use "DCS.openbeta")
+3. Start DCS. The ship is in the Mission Editor under Ship, country Spain,
+   as "BAM". Choose P-41 to P-46 in the paint scheme list.
+
+This version has not been run inside DCS yet. If the ship is missing or looks
+wrong, the reason is in Saved Games\DCS\Logs\dcs.log (search for "BAM").
+
+FIRST TEST CHECKLIST
+- Ship appears in the Mission Editor and 3D view; all six numbers change.
+- It floats at the painted waterline, sails at 20 kn and has a wake.
+- 76 mm, 25 mm and 12.7 mm guns turn the right way and fire from the muzzle.
+- A helicopter can start on the flight deck and land on it.
+
+ESTIMATES, NOT TAKEN FROM THE REFERENCE PDF OR THE 3D MODEL
+- Underwater hull, bow bulb, shafts, propellers and rudders.
+- 12.7 mm mounts and the whip antennas.
+- Hit points, radar and infrared signature, turning and acceleration values.
+- The search radar is DCS's Perry radar; the guns use DCS's own Mk 75, M242 and M2.
+
+NOT IN THIS VERSION
+Railings, lights at night, damage and wreck models, moving hangar door.
+
+The model files were made with Eagle Dynamics' Blender EDM exporter.
+
+CHANGES IN 0.2.0
+New textures: two 4096 sheets with relief maps, uneven hull plating, corrected
+greys, softer hull numbers, worn decks with tie-down points, light weathering.
+When updating, delete the old mod folder first.
+
+CHANGES IN 0.3.0
+Six liveries, P-41 to P-46. Only the hull number differs; the ship name on the
+stern was removed. Each livery now carries its own number texture, which fixes
+the livery lookup in 0.1.0 and 0.2.0. Speed, range and crew follow the ship files.
+
+CHANGES IN 0.3.1
+Renamed from BAM_Meteoro to BAM (folder, unit name and livery folder). Delete the
+old BAM_Meteoro folder. Missions that used the old unit need the ship placed again.
