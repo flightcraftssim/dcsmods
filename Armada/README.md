@@ -4,7 +4,7 @@ DCS World mods of Spanish Navy (Armada Española) units.
 
 | Mod | Type | Version | Status |
 |---|---|---|---|
-| [BAM](BAM) | AI ship | 0.3.2 | Loads in DCS; guns and helicopter landing not yet tested |
+| [BAM](BAM) | AI ship | 0.4.0 | Loads in DCS; guns, night lights and helicopter landing not yet tested |
 
 ## BAM
 
