@@ -1,6 +1,6 @@
 -- Meteoro class Buque de Accion Maritima (BAM), Spanish Navy
 -- Animation arguments used by bam.edm:
---   1 propellers, 2 main radar, 3 navigation radar, 69 night lights
+--   1 propellers, 2 main radar, 3 navigation radar, 69 night lights, 150 flight deck railings (0 raised, 1 folded)
 --   13/14/117   76 mm gun: train, elevation, recoil
 --   19/20/120   port 25 mm mount        21/22/121   starboard 25 mm mount
 --   23/24       port 12.7 mm mount      25/26       starboard 12.7 mm mount
@@ -59,6 +59,7 @@ GT.exhaust =
 
 GT.animation_arguments =
 {
+	flight_deck_fences = 150,   -- railings fold outboard for helicopter operations
 	nav_lights      = 69,   -- all night lights, including the flight deck
 	water_propeller = 1,
 	radar1_rotation = 2,

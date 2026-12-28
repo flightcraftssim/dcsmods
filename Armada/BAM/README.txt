@@ -1,4 +1,4 @@
-BAM for DCS World, version 0.4.0
+BAM for DCS World, version 0.5.0
 
 INSTALL
 1. Close DCS.
@@ -24,7 +24,7 @@ ESTIMATES, NOT TAKEN FROM THE REFERENCE PDF OR THE 3D MODEL
 - The search radar is DCS's Perry radar; the guns use DCS's own Mk 75, M242 and M2.
 
 NOT IN THIS VERSION
-Railings, damage and wreck models, moving hangar door.
+Damage and wreck models, moving hangar door.
 
 The model files were made with Eagle Dynamics' Blender EDM exporter.
 
@@ -52,3 +52,11 @@ Night lights, all switched together by DCS (animation argument 69):
 - green lights around the flight deck and yellow lights on the landing circle
 - two floodlights on the hangar pointing down at the flight deck
 There is no glide slope indicator. The light layout is an estimate.
+
+CHANGES IN 0.5.0
+- folding railings with nets around the flight deck (animation argument 150,
+  switched by DCS through flight_deck_fences: 0 raised, 1 folded outboard)
+- flight deck markings, hangar door bands, life rafts and quarterdeck crane
+  redone from photographs of the real ships
+- more detailed 25 mm and 12.7 mm guns; the 25 mm mounts turn on their own centre
+- deck floodlights moved to the top corners of the hangar door
