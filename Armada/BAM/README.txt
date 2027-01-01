@@ -1,4 +1,4 @@
-BAM for DCS World, version 0.5.0
+BAM for DCS World, version 0.6.0
 
 INSTALL
 1. Close DCS.
@@ -60,3 +60,13 @@ CHANGES IN 0.5.0
   redone from photographs of the real ships
 - more detailed 25 mm and 12.7 mm guns; the 25 mm mounts turn on their own centre
 - deck floodlights moved to the top corners of the hangar door
+
+CHANGES IN 0.6.0
+Night lights rebuilt from a night photograph of the real ship:
+- white floodlights on the hangar wall lighting the hangar and the flight deck,
+  green light strips on both hangar edges
+- red lights on the forecastle, quarterdeck and masthead, green light on the mast
+- brighter deck edge (green) and landing circle (yellow) lights, new white lights
+  along the deck centreline and red drop line under the aft edge of the deck
+- lamp glasses now glow by themselves
+The deck edge, circle, centreline and drop line lights are not in the photograph.
