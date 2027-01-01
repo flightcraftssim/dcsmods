@@ -1,4 +1,4 @@
-BAM for DCS World, version 0.6.0
+BAM for DCS World, version 0.7.0
 
 INSTALL
 1. Close DCS.
@@ -70,3 +70,9 @@ Night lights rebuilt from a night photograph of the real ship:
   along the deck centreline and red drop line under the aft edge of the deck
 - lamp glasses now glow by themselves
 The deck edge, circle, centreline and drop line lights are not in the photograph.
+
+CHANGES IN 0.7.0
+- see-through bridge windows with a simple bridge interior: front consoles with
+  screens, overhead panels, centre console, two watch chairs, chart table
+- faint red light in the bridge at night; forecastle red light made weaker
+The interior is only drawn within 1,200 m; beyond that the windows are dark.
