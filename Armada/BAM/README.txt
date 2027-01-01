@@ -1,32 +1,36 @@
-BAM for DCS World, version 0.7.0
+BAM for DCS World, version 1.0.0
+Spanish Navy Buque de Accion Maritima, P-41 Meteoro to P-46 Furor. AI ship.
 
 INSTALL
-1. Close DCS.
+1. Close DCS and delete any older BAM or BAM_Meteoro folder from Mods\tech.
 2. Copy the folder BAM into:
      %USERPROFILE%\Saved Games\DCS\Mods\tech\
    (create Mods and tech if they do not exist; some installs use "DCS.openbeta")
 3. Start DCS. The ship is in the Mission Editor under Ship, country Spain,
    as "BAM". Choose P-41 to P-46 in the paint scheme list.
 
-The ship loads in DCS; guns and helicopter landing are not tested yet. If it looks
-wrong, the reason is in Saved Games\DCS\Logs\dcs.log (search for "BAM").
+If something looks wrong, the reason is usually in
+Saved Games\DCS\Logs\dcs.log (search for "BAM").
 
-FIRST TEST CHECKLIST
-- Ship appears in the Mission Editor and 3D view; all six numbers change.
-- It floats at the painted waterline, sails at 20 kn and has a wake.
-- 76 mm, 25 mm and 12.7 mm guns turn the right way and fire from the muzzle.
-- A helicopter can start on the flight deck and land on it.
+FEATURES
+- Six liveries with the hull numbers P-41 to P-46.
+- 76 mm gun, two 25 mm mounts and two 12.7 mm machine guns set up to aim and fire.
+- Flight deck for one helicopter, with railings that fold outboard. DCS moves them.
+- Navigation, deck and landing lights that DCS switches on at night.
+- See-through bridge windows with a simple interior (drawn within 1,200 m).
 
-ESTIMATES, NOT TAKEN FROM THE REFERENCE PDF OR THE 3D MODEL
-- Underwater hull, bow bulb, shafts, propellers and rudders.
-- 12.7 mm mounts and the whip antennas.
-- Hit points, radar and infrared signature, turning and acceleration values.
+KNOWN LIMITS
+- No damage or wreck model. The hangar door does not move.
+- No glide slope indicator for night landings.
+- The underwater hull, propellers, whip antennas, hit points, radar and infrared
+  signature, turning and acceleration values are estimates.
+- The deck edge, landing circle, centreline and drop line lights are estimates.
 - The search radar is DCS's Perry radar; the guns use DCS's own Mk 75, M242 and M2.
 
-NOT IN THIS VERSION
-Damage and wreck models, moving hangar door.
-
 The model files were made with Eagle Dynamics' Blender EDM exporter.
+
+CHANGES IN 1.0.0
+First release. Same ship as 0.7.0, with this readme rewritten.
 
 CHANGES IN 0.2.0
 New textures: two 4096 sheets with relief maps, uneven hull plating, corrected

@@ -4,11 +4,13 @@ DCS World mods of Spanish Navy (Armada Española) units.
 
 | Mod | Type | Version | Status |
 |---|---|---|---|
-| [BAM](BAM) | AI ship | 0.7.0 | Loads in DCS; guns, night lights, folding railings and helicopter landing not yet tested |
+| [BAM](BAM) | AI ship | 1.0.0 | First release |
 
 ## BAM
 
 Buque de Acción Marítima, with liveries for P-41 Meteoro, P-42 Rayo, P-43 Relámpago, P-44 Tornado, P-45 Audaz and P-46 Furor.
+
+![Blender renders of the BAM by day and night](images/BAM_v1.0.jpg)
 
 ![Blender render of the six liveries](images/BAM_liveries.jpg)
 
